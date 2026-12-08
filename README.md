@@ -1,0 +1,1 @@
+# VidaTrade.Journal
